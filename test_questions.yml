@@ -1,0 +1,15 @@
+
+q1:
+  type: noul
+  instructions: Is this about programming?
+q2:
+  type: score
+  instructions: Rate the complexity
+  criteria: ["Low", "Medium", "High", "Extreme"]
+q3:
+  type: choice
+  instructions: What language is mentioned?
+  criteria:
+    A: Python
+    B: Rust
+    C: JavaScript
